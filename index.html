@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfólio de Davi de Souza Bonifacio, desenvolvedor web em formação." />
+    <title>Davi Bonifacio — Desenvolvedor Web</title>
+    <script>
+      (() => {
+        let theme = localStorage.getItem("theme");
+        if (!theme) theme = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.style.colorScheme = theme;
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav class="nav-pill" aria-label="Navegação principal">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menu">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <span class="nav-indicator" aria-hidden="true"></span>
+        <a class="nav-link active" href="#top" data-i18n="navHome" aria-current="page">Início</a>
+        <a class="nav-link" href="#work" data-i18n="navProjects">Projetos</a>
+        <a class="nav-link" href="#about" data-i18n="navAbout">Sobre</a>
+        <a class="nav-link" href="#contact" data-i18n="navContact">Contato</a>
+      </div>
+      <div class="nav-actions">
+        <a class="resume-button" href="mailto:souzadavitati@gmail.com" data-i18n="resume">Currículo</a>
+        <button class="lang-button" type="button" aria-label="Mudar idioma">PT</button>
+        <button class="theme-button" type="button" aria-label="Alternar tema">
+          <span class="theme-icon" aria-hidden="true">☾</span>
+        </button>
+      </div>
+    </nav>
+
+    <header class="hero" id="top">
+      <div class="hero-content fade-up">
+        <p class="eyebrow" data-i18n="eyebrow">Portfólio / 2026</p>
+        <h1 data-i18n-html="heroTitle">Engenheiro de Software<br /><em>Designer UI/UX</em></h1>
+        <p class="hero-subtitle" data-i18n="heroSubtitle">Construindo interfaces claras e experiências digitais bem pensadas.</p>
+        <p class="tech-line">HTML · CSS · Python · Web Design</p>
+      </div>
+      <a class="scroll-cue" href="#work" aria-label="Ir para projetos"><span></span></a>
+    </header>
+
+    <main>
+      <section class="section work-section" id="work">
+        <div class="section-heading fade-up">
+          <p class="section-kicker" data-i18n="selection">Seleção 01—03</p>
+          <h2><em data-i18n="workTitle">Meus Trabalhos</em></h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card interactive-block project-card--mint fade-up">
+            <div class="project-meta"><span>01</span><span>Web / 2026</span></div>
+            <div class="project-preview preview-dashboard">
+              <div class="browser-bar"><i></i><i></i><i></i></div>
+              <div class="dashboard-ui">
+                <div class="mini-sidebar"></div>
+                <div class="mini-content">
+                  <strong>Overview</strong><div class="mini-chart"></div>
+                  <div class="mini-cards"><b></b><b></b><b></b></div>
+                </div>
+              </div>
+            </div>
+            <h3>Clarity Dashboard</h3>
+          </article>
+          <article class="project-card interactive-block project-card--sand fade-up">
+            <div class="project-meta"><span>02</span><span data-i18n="identityMeta">Identidade / 2026</span></div>
+            <div class="project-preview preview-editorial">
+              <div class="editorial-mark">A</div>
+              <div><strong>FORM<br>&amp; FIELD</strong><small>Editorial / Issue 08</small></div>
+            </div>
+            <h3>Form &amp; Field</h3>
+          </article>
+          <article class="project-card interactive-block project-card--blue fade-up">
+            <div class="project-meta"><span>03</span><span data-i18n="productMeta">Produto / 2026</span></div>
+            <div class="project-preview preview-mobile">
+              <div class="phone"><div class="phone-notch"></div><div class="phone-orb"></div><div class="phone-copy"></div></div>
+              <div class="phone phone--back"><div class="phone-notch"></div><div class="phone-copy"></div></div>
+            </div>
+            <h3>Quiet Mobile</h3>
+          </article>
+        </div>
+        <a class="pill-button" href="#contact"><span data-i18n="seeMore">Ver mais</span> <b>↗</b></a>
+      </section>
+
+      <section class="section about-section" id="about">
+        <p class="section-kicker fade-up" data-i18n="profile">Perfil / 02</p>
+        <h2 class="fade-up"><em data-i18n="aboutTitle">Sobre Mim</em></h2>
+        <p class="about-copy fade-up" data-i18n="aboutCopy">Sou Davi, estudante do ensino médio e desenvolvedor web em formação. Gosto de transformar ideias em interfaces simples, acessíveis e visualmente consistentes — aprendendo um pouco mais a cada projeto.</p>
+      </section>
+
+      <section class="section skills-section" aria-labelledby="skills-title">
+        <p class="section-kicker" data-i18n="capabilities">Competências / 03</p>
+        <h2 id="skills-title" class="sr-only" data-i18n="skillsTitle">Habilidades</h2>
+        <div class="skills-grid">
+          <article class="skill-card interactive-block fade-up">
+            <span class="skill-number">01</span><h3 data-i18n="frontend">Frontend</h3>
+            <ul><li data-i18n="htmlCss">HTML &amp; CSS</li><li data-i18n="responsive">Design responsivo</li><li data-i18n="prototype">Prototipação de UI</li><li data-i18n="a11y">Acessibilidade web</li></ul>
+          </article>
+          <article class="skill-card interactive-block fade-up">
+            <span class="skill-number">02</span><h3 data-i18n="programming">Programação</h3>
+            <ul><li data-i18n="python">Fundamentos de Python</li><li data-i18n="logic">Lógica e algoritmos</li><li data-i18n="git">Git &amp; GitHub</li><li data-i18n="problem">Resolução de problemas</li></ul>
+          </article>
+          <article class="skill-card interactive-block fade-up">
+            <span class="skill-number">03</span><h3 data-i18n="tools">Ferramentas</h3>
+            <ul><li>Visual Studio Code</li><li data-i18n="figma">Figma básico</li><li data-i18n="devtools">DevTools do navegador</li><li>Git</li></ul>
+          </article>
+          <article class="skill-card interactive-block fade-up">
+            <span class="skill-number">04</span><h3 data-i18n="learning">Aprendizado</h3>
+            <ul><li>JavaScript</li><li>React</li><li data-i18n="uiux">Princípios UI/UX</li><li data-i18n="english">Inglês</li></ul>
+          </article>
+        </div>
+        <article class="workflow-card interactive-block fade-up">
+          <div class="workflow-icon" aria-hidden="true">↗</div>
+          <div><p class="workflow-label" data-i18n="process">Processo</p><h3 data-i18n="workflow">Fluxo completo</h3></div>
+          <p data-i18n="workflowCopy">Da primeira ideia ao refinamento visual: pesquisa, estrutura, prototipação e implementação.</p>
+        </article>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="contact-heading fade-up">
+          <p class="section-kicker" data-i18n="collaboration">Colaboração / 04</p>
+          <h2><em data-i18n="contactTitle">Entre em contato</em></h2>
+        </div>
+        <div class="contact-grid interactive-block">
+          <div class="contact-info">
+            <p class="status"><i></i><span data-i18n="openWork">Disponível para trabalho</span></p>
+            <p class="contact-copy" data-i18n="contactCopy">Disponível para oportunidades de jovem aprendiz e projetos colaborativos em desenvolvimento web.</p>
+            <div class="social-links">
+              <a href="https://github.com/davibonic" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a href="https://www.linkedin.com/in/davi-bonif%C3%A1cio-6a0a3239a/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+              <a href="mailto:souzadavitati@gmail.com" data-i18n="emailLink">E-mail ↗</a>
+            </div>
+            <a class="call-button" href="mailto:souzadavitati@gmail.com?subject=Vamos conversar"><span data-i18n="bookCall">Agendar uma conversa</span> <b>↗</b></a>
+          </div>
+          <form class="contact-form" action="#" method="post">
+            <label><span data-i18n="name">Nome</span><input type="text" name="name" autocomplete="name" required /></label>
+            <label><span data-i18n="email">E-mail</span><input type="email" name="email" autocomplete="email" required /></label>
+            <label><span data-i18n="message">Mensagem</span><textarea name="message" rows="5" required></textarea></label>
+            <button type="submit"><span data-i18n="send">Enviar</span> <b>↗</b></button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p class="footer-description" data-i18n="footerDescription">Desenvolvedor web em formação, baseado em Barueri — SP.</p>
+      <div class="footer-columns">
+        <div><p data-i18n="menu">Menu</p><a href="#top" data-i18n="navHome">Início</a><a href="#work" data-i18n="navProjects">Projetos</a><a href="#about" data-i18n="navAbout">Sobre</a></div>
+        <div><p data-i18n="footerContact">Contato</p><a href="mailto:souzadavitati@gmail.com" data-i18n="email">E-mail</a><a href="https://github.com/davibonic" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/davi-bonif%C3%A1cio-6a0a3239a/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+      </div>
+      <div class="wordmark" aria-label="Davi Bonifacio">DAVI BONIFACIO</div>
+    </footer>
+    <script src="js/translations.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
